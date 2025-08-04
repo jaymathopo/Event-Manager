@@ -1,0 +1,7 @@
+/* src/styles/app.css */
+
+body {
+  padding-top: 70px; /* So content isn’t hidden behind fixed header */
+  background-color: #f8f9fa;
+  font-family: sans-serif;
+}
